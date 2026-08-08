@@ -7,7 +7,7 @@ An intuitive, production-ready PySide tool for **Autodesk Maya** that eliminates
 ## 📸 Preview & UI Overview
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/thecodemaster21/maya-missing-file-cleaner/main/assets/preview.png" alt="Missing File Cleaner Interface Overview" width="850">
+  <img src="assets/preview.png" alt="Missing File Cleaner Interface Overview" width="700">
 </p>
 
 ---
