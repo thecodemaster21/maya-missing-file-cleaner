@@ -1,30 +1,38 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2870
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-\paperw11900\paperh16840\margl1440\margr1440\vieww19140\viewh8400\viewkind0
-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+# Maya Missing File Cleaner (v2.1)
 
-\f0\fs24 \cf0 # Maya Missing File Cleaner\
-\
-A standalone PySide UI tool for **Autodesk Maya** that opens heavy Maya scenes safely by suspending viewport redraws and automatically stripping broken texture file paths.\
-\
-![Maya Tool Preview](https://raw.githubusercontent.com/thecodemaster21/maya-missing-file-cleaner/main/preview.png)\
-\
-## Features\
-\
-- **Cross-Version Compatibility:** Supports Maya 2018 through 2026+ (Python 2.7, Python 3, PySide2, and PySide6).\
-- **Viewport Optimization:** Forces Bounding Box display mode and suspends viewport refresh during scene loading to prevent crashes.\
-- **Path Cleanup:** Detects non-existent file paths on `file` nodes and clears the `fileTextureName` attribute without breaking shader assignments.\
-- **Detailed Report:** Displays affected nodes, connected materials, and missing file paths inside a structured list.\
-\
-## Installation & Usage\
-\
-1. Open Autodesk Maya.\
-2. Open the **Script Editor** (Python tab).\
-3. Paste the contents of `missing_file_cleaner.py` and click **Execute**.\
-\
-### Launching via Python Command\
-```python\
-import missing_file_cleaner\
-missing_file_cleaner.show_cleaner_ui()}
+An intuitive, production-ready PySide tool for **Autodesk Maya** that eliminates missing file texture paths upon scene opening—preventing viewport crashes and long scene load times.
+
+---
+
+## 📸 Preview & UI Overview
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/thecodemaster21/maya-missing-file-cleaner/main/assets/preview.png" alt="Missing File Cleaner Interface Overview" width="850">
+</p>
+
+---
+
+## ✨ Features
+
+- **Viewport Optimization:** Automatically sets display mode to Bounding Box and suspends viewport refresh during scene load to handle corrupt or heavy scenes safely.
+- **Automated Missing Path Stripping:** Scans all `file` nodes upon opening, identifies missing/invalid texture paths on disk, and clears the path attribute without breaking downstream material connections.
+- **Structured Report Window:** Displays a detailed `QTreeWidget` breakdown of affected file nodes, connected shader materials, and removed file paths.
+- **Cross-Version Support:** Fully compatible with PySide2 (Maya 2018–2024 / Python 2.7 & 3) and PySide6 (Maya 2025+).
+
+---
+
+## 🚀 Quick Start
+
+### Option 1: Direct Execution via Script Editor
+1. Open Autodesk Maya.
+2. Open the **Script Editor** (`Windows > General Editors > Script Editor`).
+3. Switch to a **Python** tab.
+4. Copy and paste the entire code from [`missing_file_cleaner.py`](missing_file_cleaner.py).
+5. Click **Execute** (or press `Ctrl + Enter`).
+
+### Option 2: Run as a Module
+Save `missing_file_cleaner.py` in your Maya scripts directory (`Documents/maya/scripts/`), then run:
+
+```python
+import missing_file_cleaner
+missing_file_cleaner.show_cleaner_ui()
