@@ -9,7 +9,7 @@
 \
 A standalone PySide UI tool for **Autodesk Maya** that opens heavy Maya scenes safely by suspending viewport redraws and automatically stripping broken texture file paths.\
 \
-![Maya Tool Preview](https://raw.githubusercontent.com/rvg-code/maya-missing-file-cleaner/main/preview.png)\
+![Maya Tool Preview](https://raw.githubusercontent.com/thecodemaster21/maya-missing-file-cleaner/main/preview.png)\
 \
 ## Features\
 \
